@@ -1,10 +1,10 @@
 -r personal-server/requirements.txt
 pytest>=8,<10
-httpx>=0.28,<1
+httpx>=0.29.0,<1
 cryptography>=46
 jsonschema>=4.25,<5
-ruff>=0.16.7,<1
+ruff>=0.17.6,<1
 pip-audit>=2.9,<3
 bandit>=1.9.4,<2
 pyserial>=3.5,<4
-esptool>=5.1,<6
+esptool>=5.7.0,<6
